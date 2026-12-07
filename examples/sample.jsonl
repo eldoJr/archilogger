@@ -1,0 +1,96 @@
+{"timestamp": "2024-05-01T12:00:00.354Z", "level": "info", "service": "api-gateway", "trace_id": "f2a752e6b438", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:00.357Z", "level": "info", "service": "auth-service", "trace_id": "f2a752e6b438", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 20}
+{"timestamp": "2024-05-01T12:00:00.379Z", "level": "info", "service": "order-service", "trace_id": "f2a752e6b438", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 143}
+{"timestamp": "2024-05-01T12:00:00.384Z", "level": "info", "service": "inventory-service", "trace_id": "f2a752e6b438", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 18}
+{"timestamp": "2024-05-01T12:00:00.394Z", "level": "info", "service": "payment-service", "trace_id": "f2a752e6b438", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 108}
+{"timestamp": "2024-05-01T12:00:00.525Z", "level": "info", "service": "ledger-db", "trace_id": "f2a752e6b438", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 20}
+{"timestamp": "2024-05-01T12:00:00.529Z", "level": "info", "service": "notification-service", "trace_id": "f2a752e6b438", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 8}
+{"timestamp": "2024-05-01T12:00:00.532Z", "level": "info", "service": "api-gateway", "trace_id": "f2a752e6b438", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:00.613Z", "level": "info", "service": "api-gateway", "trace_id": "95315d9dc9f8", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:00.616Z", "level": "info", "service": "auth-service", "trace_id": "95315d9dc9f8", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 24}
+{"timestamp": "2024-05-01T12:00:00.642Z", "level": "info", "service": "order-service", "trace_id": "95315d9dc9f8", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 87}
+{"timestamp": "2024-05-01T12:00:00.647Z", "level": "info", "service": "inventory-service", "trace_id": "95315d9dc9f8", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 17}
+{"timestamp": "2024-05-01T12:00:00.657Z", "level": "info", "service": "payment-service", "trace_id": "95315d9dc9f8", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 112}
+{"timestamp": "2024-05-01T12:00:00.732Z", "level": "info", "service": "ledger-db", "trace_id": "95315d9dc9f8", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 16}
+{"timestamp": "2024-05-01T12:00:00.736Z", "level": "info", "service": "notification-service", "trace_id": "95315d9dc9f8", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 18}
+{"timestamp": "2024-05-01T12:00:00.739Z", "level": "info", "service": "api-gateway", "trace_id": "95315d9dc9f8", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:00.905Z", "level": "info", "service": "api-gateway", "trace_id": "3d9c11e20b8f", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:00.908Z", "level": "info", "service": "auth-service", "trace_id": "3d9c11e20b8f", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 25}
+{"timestamp": "2024-05-01T12:00:00.935Z", "level": "info", "service": "order-service", "trace_id": "3d9c11e20b8f", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 114}
+{"timestamp": "2024-05-01T12:00:00.940Z", "level": "info", "service": "inventory-service", "trace_id": "3d9c11e20b8f", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 18}
+{"timestamp": "2024-05-01T12:00:00.950Z", "level": "info", "service": "payment-service", "trace_id": "3d9c11e20b8f", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 234}
+{"timestamp": "2024-05-01T12:00:01.052Z", "level": "info", "service": "ledger-db", "trace_id": "3d9c11e20b8f", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 6}
+{"timestamp": "2024-05-01T12:00:01.056Z", "level": "info", "service": "notification-service", "trace_id": "3d9c11e20b8f", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 12}
+{"timestamp": "2024-05-01T12:00:01.059Z", "level": "info", "service": "api-gateway", "trace_id": "3d9c11e20b8f", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:01.701Z", "level": "info", "service": "api-gateway", "trace_id": "a09fa170b338", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:01.704Z", "level": "info", "service": "auth-service", "trace_id": "a09fa170b338", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 9}
+{"timestamp": "2024-05-01T12:00:01.715Z", "level": "info", "service": "order-service", "trace_id": "a09fa170b338", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 733}
+{"timestamp": "2024-05-01T12:00:01.720Z", "level": "info", "service": "inventory-service", "trace_id": "a09fa170b338", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 52}
+{"timestamp": "2024-05-01T12:00:01.730Z", "level": "info", "service": "payment-service", "trace_id": "a09fa170b338", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 191}
+{"timestamp": "2024-05-01T12:00:02.037Z", "level": "info", "service": "api-gateway", "trace_id": "8e810becd7b0", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:02.040Z", "level": "info", "service": "auth-service", "trace_id": "8e810becd7b0", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 17}
+{"timestamp": "2024-05-01T12:00:02.059Z", "level": "info", "service": "order-service", "trace_id": "8e810becd7b0", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 113}
+{"timestamp": "2024-05-01T12:00:02.064Z", "level": "info", "service": "inventory-service", "trace_id": "8e810becd7b0", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 24}
+{"timestamp": "2024-05-01T12:00:02.074Z", "level": "info", "service": "payment-service", "trace_id": "8e810becd7b0", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 228}
+{"timestamp": "2024-05-01T12:00:02.175Z", "level": "info", "service": "ledger-db", "trace_id": "8e810becd7b0", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 6}
+{"timestamp": "2024-05-01T12:00:02.179Z", "level": "info", "service": "notification-service", "trace_id": "8e810becd7b0", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 14}
+{"timestamp": "2024-05-01T12:00:02.182Z", "level": "info", "service": "api-gateway", "trace_id": "8e810becd7b0", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:02.434Z", "level": "warn", "service": "order-service", "trace_id": "a09fa170b338", "span_id": "s3", "message": "upstream slow", "parent_span_id": "s1"}
+{"timestamp": "2024-05-01T12:00:02.451Z", "level": "info", "service": "ledger-db", "trace_id": "a09fa170b338", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 4}
+{"timestamp": "2024-05-01T12:00:02.455Z", "level": "info", "service": "notification-service", "trace_id": "a09fa170b338", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 12}
+{"timestamp": "2024-05-01T12:00:02.458Z", "level": "info", "service": "api-gateway", "trace_id": "a09fa170b338", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:02.935Z", "level": "info", "service": "api-gateway", "trace_id": "d0ed8f6d0558", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:02.938Z", "level": "info", "service": "auth-service", "trace_id": "d0ed8f6d0558", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 13}
+{"timestamp": "2024-05-01T12:00:02.953Z", "level": "info", "service": "order-service", "trace_id": "d0ed8f6d0558", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 73}
+{"timestamp": "2024-05-01T12:00:02.958Z", "level": "info", "service": "inventory-service", "trace_id": "d0ed8f6d0558", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 52}
+{"timestamp": "2024-05-01T12:00:02.968Z", "level": "error", "service": "payment-service", "trace_id": "d0ed8f6d0558", "span_id": "s5", "message": "card declined", "parent_span_id": "s3", "duration_ms": 236, "status": 502}
+{"timestamp": "2024-05-01T12:00:03.029Z", "level": "error", "service": "order-service", "trace_id": "d0ed8f6d0558", "span_id": "s3", "message": "order failed", "parent_span_id": "s1", "status": 502}
+{"timestamp": "2024-05-01T12:00:03.516Z", "level": "info", "service": "api-gateway", "trace_id": "3018a38fd547", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:03.519Z", "level": "info", "service": "auth-service", "trace_id": "3018a38fd547", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 11}
+{"timestamp": "2024-05-01T12:00:03.532Z", "level": "info", "service": "order-service", "trace_id": "3018a38fd547", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 130}
+{"timestamp": "2024-05-01T12:00:03.537Z", "level": "info", "service": "inventory-service", "trace_id": "3018a38fd547", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 60}
+{"timestamp": "2024-05-01T12:00:03.547Z", "level": "info", "service": "payment-service", "trace_id": "3018a38fd547", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 106}
+{"timestamp": "2024-05-01T12:00:03.665Z", "level": "info", "service": "ledger-db", "trace_id": "3018a38fd547", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 21}
+{"timestamp": "2024-05-01T12:00:03.669Z", "level": "info", "service": "notification-service", "trace_id": "3018a38fd547", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 6}
+{"timestamp": "2024-05-01T12:00:03.672Z", "level": "info", "service": "api-gateway", "trace_id": "3018a38fd547", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:04.224Z", "level": "info", "service": "api-gateway", "trace_id": "34b99e7769b1", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:04.227Z", "level": "info", "service": "auth-service", "trace_id": "34b99e7769b1", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 29}
+{"timestamp": "2024-05-01T12:00:04.258Z", "level": "info", "service": "order-service", "trace_id": "34b99e7769b1", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 728}
+{"timestamp": "2024-05-01T12:00:04.263Z", "level": "info", "service": "inventory-service", "trace_id": "34b99e7769b1", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 42}
+{"timestamp": "2024-05-01T12:00:04.273Z", "level": "info", "service": "payment-service", "trace_id": "34b99e7769b1", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 170}
+{"timestamp": "2024-05-01T12:00:04.678Z", "level": "info", "service": "api-gateway", "trace_id": "4cbd5c90a958", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:04.681Z", "level": "info", "service": "auth-service", "trace_id": "4cbd5c90a958", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 13}
+{"timestamp": "2024-05-01T12:00:04.696Z", "level": "info", "service": "order-service", "trace_id": "4cbd5c90a958", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 149}
+{"timestamp": "2024-05-01T12:00:04.701Z", "level": "info", "service": "inventory-service", "trace_id": "4cbd5c90a958", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 30}
+{"timestamp": "2024-05-01T12:00:04.711Z", "level": "info", "service": "payment-service", "trace_id": "4cbd5c90a958", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 110}
+{"timestamp": "2024-05-01T12:00:04.848Z", "level": "info", "service": "ledger-db", "trace_id": "4cbd5c90a958", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 21}
+{"timestamp": "2024-05-01T12:00:04.852Z", "level": "info", "service": "notification-service", "trace_id": "4cbd5c90a958", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 14}
+{"timestamp": "2024-05-01T12:00:04.855Z", "level": "info", "service": "api-gateway", "trace_id": "4cbd5c90a958", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:04.952Z", "level": "warn", "service": "order-service", "trace_id": "34b99e7769b1", "span_id": "s3", "message": "upstream slow", "parent_span_id": "s1"}
+{"timestamp": "2024-05-01T12:00:04.989Z", "level": "info", "service": "ledger-db", "trace_id": "34b99e7769b1", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 17}
+{"timestamp": "2024-05-01T12:00:04.993Z", "level": "info", "service": "notification-service", "trace_id": "34b99e7769b1", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 19}
+{"timestamp": "2024-05-01T12:00:04.996Z", "level": "info", "service": "api-gateway", "trace_id": "34b99e7769b1", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:05.229Z", "level": "info", "service": "api-gateway", "trace_id": "7ebf86734721", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:05.232Z", "level": "info", "service": "auth-service", "trace_id": "7ebf86734721", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 22}
+{"timestamp": "2024-05-01T12:00:05.256Z", "level": "info", "service": "order-service", "trace_id": "7ebf86734721", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 96}
+{"timestamp": "2024-05-01T12:00:05.261Z", "level": "info", "service": "inventory-service", "trace_id": "7ebf86734721", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 53}
+{"timestamp": "2024-05-01T12:00:05.271Z", "level": "info", "service": "payment-service", "trace_id": "7ebf86734721", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 108}
+{"timestamp": "2024-05-01T12:00:05.355Z", "level": "info", "service": "ledger-db", "trace_id": "7ebf86734721", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 6}
+{"timestamp": "2024-05-01T12:00:05.359Z", "level": "info", "service": "notification-service", "trace_id": "7ebf86734721", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 18}
+{"timestamp": "2024-05-01T12:00:05.362Z", "level": "info", "service": "api-gateway", "trace_id": "7ebf86734721", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:05.779Z", "level": "info", "service": "api-gateway", "trace_id": "c1d32a3af4d4", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:05.782Z", "level": "info", "service": "auth-service", "trace_id": "c1d32a3af4d4", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 12}
+{"timestamp": "2024-05-01T12:00:05.796Z", "level": "info", "service": "order-service", "trace_id": "c1d32a3af4d4", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 122}
+{"timestamp": "2024-05-01T12:00:05.801Z", "level": "info", "service": "inventory-service", "trace_id": "c1d32a3af4d4", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 41}
+{"timestamp": "2024-05-01T12:00:05.811Z", "level": "info", "service": "payment-service", "trace_id": "c1d32a3af4d4", "span_id": "s5", "message": "charge ok", "parent_span_id": "s3", "duration_ms": 100}
+{"timestamp": "2024-05-01T12:00:05.921Z", "level": "info", "service": "ledger-db", "trace_id": "c1d32a3af4d4", "span_id": "s6", "message": "insert ledger", "parent_span_id": "s5", "duration_ms": 24}
+{"timestamp": "2024-05-01T12:00:05.925Z", "level": "info", "service": "notification-service", "trace_id": "c1d32a3af4d4", "span_id": "s7", "message": "email queued", "parent_span_id": "s3", "duration_ms": 7}
+{"timestamp": "2024-05-01T12:00:05.928Z", "level": "info", "service": "api-gateway", "trace_id": "c1d32a3af4d4", "span_id": "s1", "message": "200 OK", "parent_span_id": "s1", "status": 200}
+{"timestamp": "2024-05-01T12:00:06.565Z", "level": "info", "service": "api-gateway", "trace_id": "8edec3baea9e", "span_id": "s1", "message": "POST /checkout received"}
+{"timestamp": "2024-05-01T12:00:06.568Z", "level": "info", "service": "auth-service", "trace_id": "8edec3baea9e", "span_id": "s2", "message": "token validated", "parent_span_id": "s1", "duration_ms": 18}
+{"timestamp": "2024-05-01T12:00:06.588Z", "level": "info", "service": "order-service", "trace_id": "8edec3baea9e", "span_id": "s3", "message": "creating order", "parent_span_id": "s1", "duration_ms": 703}
+{"timestamp": "2024-05-01T12:00:06.593Z", "level": "info", "service": "inventory-service", "trace_id": "8edec3baea9e", "span_id": "s4", "message": "stock reserved", "parent_span_id": "s3", "duration_ms": 59}
+{"timestamp": "2024-05-01T12:00:06.603Z", "level": "error", "service": "payment-service", "trace_id": "8edec3baea9e", "span_id": "s5", "message": "card declined", "parent_span_id": "s3", "duration_ms": 179, "status": 502}
+{"timestamp": "2024-05-01T12:00:07.268Z", "level": "warn", "service": "order-service", "trace_id": "8edec3baea9e", "span_id": "s3", "message": "upstream slow", "parent_span_id": "s1"}
+{"timestamp": "2024-05-01T12:00:07.294Z", "level": "error", "service": "order-service", "trace_id": "8edec3baea9e", "span_id": "s3", "message": "order failed", "parent_span_id": "s1", "status": 502}
+this line is not json
